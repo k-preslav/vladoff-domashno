@@ -1,0 +1,29 @@
+# Compiled executables
+*.exe
+*.out
+library
+
+# Object files
+*.o
+*.obj
+
+# Compiler-generated files
+*.d
+*.pdb
+*.ilk
+
+# IDE specific files
+.vscode/
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.swp
